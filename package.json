@@ -1,0 +1,11 @@
+{
+  "name": "zinc-talk-fronted",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev-server.js",
+    "start": "node server/dev-server.js",
+    "test": "node --test"
+  }
+}
